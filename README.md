@@ -129,8 +129,7 @@ Being upfront about this is part of doing the analysis honestly, and it's the ki
 ```
 .
 ├── README.md
-├── src/
-│   └── turbine_blade_thermoelastic_fem.py   # complete, self-contained solver + study
+├── ThermoMechanical_FEM_Solver.ipynb   # complete, self-contained solver + study
 ├── results/
 │   ├── blade_mda_results.png                # temperature + von Mises stress contours
 │   ├── mesh_convergence.png                 # strain-energy convergence plots
