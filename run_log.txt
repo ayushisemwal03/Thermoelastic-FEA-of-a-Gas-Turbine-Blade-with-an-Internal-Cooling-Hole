@@ -1,0 +1,54 @@
+======================================================================
+ DISCLAIMER & ASSUMPTIONS:
+ - 2D Plane Stress elasticity is assumed (thin blade approximation).
+ - Steady-state thermal conduction (no transient effects).
+ - Constant isotropic material properties (no temperature dependence).
+ - Linear elastic material model (no plasticity or creep).
+ - No radiation, oxidation, or centrifugal loading included.
+ - Root constraint is fully clamped, introducing artificial local stresses.
+======================================================================
+
+
+--- Running Academic Validation (Thermoelastic Formulation) ---
+Free Expansion - Node 1 U_x (Expected 1.4000e-03 m): 1.4000e-03 m
+Free Expansion - Max Von Mises Stress (Expected 0 Pa): 9.52e-08 Pa
+Clamped Block  - Max Von Mises Stress (Theory 4.00e+08 Pa): 4.00e+08 Pa
+Validation PASSED: CST thermal and mechanical formulation is mathematically exact.
+
+--- Starting Turbine Blade Mesh Convergence Study ---
+
+[Running Mesh Factor: 0.8]
+Mesh Stats: Nodes=1326, Elements=2424
+Max Temp: 1600.00 K
+Max Disp: 16.4229 mm
+Global Strain Energy: 9764330.80 J
+Solve Time: 0.61 s
+
+[Running Mesh Factor: 1.2]
+Mesh Stats: Nodes=2860, Elements=5376
+Max Temp: 1600.00 K
+Max Disp: 16.4201 mm
+Global Strain Energy: 9762980.62 J
+Solve Time: 1.48 s
+Change in Strain Energy from previous mesh: 0.014%
+
+[Running Mesh Factor: 1.6]
+Mesh Stats: Nodes=4958, Elements=9458
+Max Temp: 1600.00 K
+Max Disp: 16.4206 mm
+Global Strain Energy: 9763412.01 J
+Solve Time: 3.11 s
+Change in Strain Energy from previous mesh: 0.004%
+
+[Running Mesh Factor: 2.0]
+Mesh Stats: Nodes=7634, Elements=14708
+Max Temp: 1600.00 K
+Max Disp: 16.4264 mm
+Global Strain Energy: 9763145.95 J
+Solve Time: 4.85 s
+Change in Strain Energy from previous mesh: 0.003%
+
+Exporting final mesh to VTK and generating plots...
+Saved 'mesh_convergence.png'
+
+--- Analysis Complete ---
