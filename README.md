@@ -114,9 +114,7 @@ Maximum nodal temperature (1600.00 K) and maximum displacement magnitude (~16.42
 
 ---
 
-## 7. Known limitations / what NOT to over-claim from this analysis
-
-Being upfront about this is part of doing the analysis honestly, and it's the kind of thing that comes up directly in a viva/interview about the project:
+## 7. Known limitations 
 
 - **The fully-clamped root and the sharp leading-edge tip are geometric stress singularities.** With linear CST elements, the *local* peak stress at these two locations does not converge with mesh refinement — it will keep increasing indefinitely as the mesh is refined further, because it's a mathematical artifact of the idealized fixed/free geometry, not a physical material stress. This is a textbook, well-documented limitation of low-order finite elements at re-entrant/discontinuous boundary conditions, not a bug in the solver — the closed-form verification in Section 5 confirms the element formulation itself is correct.
 - The global strain-energy convergence result (Section 6.2) is the metric to cite for "the mesh is fine enough" — the raw peak von Mises stress value should **not** be quoted as a converged design stress without further treatment (e.g., stress linearization at a fixed distance from the singularity, or a design allowable derived by a different method).
@@ -165,6 +163,6 @@ Total run time for all four mesh resolutions is well under a minute on a standar
 | Python (NumPy, SciPy) | Core FEM implementation — matrix assembly, sparse linear solve |
 | `scipy.spatial.Delaunay` | Unstructured triangular mesh generation |
 | Matplotlib | Contour plotting and convergence plots |
-| ParaView (optional) | Visualizing the exported `.vtk` field results |
+| ParaView | Visualizing the exported `.vtk` field results |
 
-No commercial or third-party FEM package (Abaqus, ANSYS, Nastran, FEniCS, etc.) was used — the element formulation, assembly, and solver are implemented from scratch, which was the point of doing this as a term project for the FEM elective.
+No commercial or third-party FEM package (Abaqus, ANSYS, Nastran, FEniCS, etc.) was used — the element formulation, assembly, and solver are implemented from scratch.
