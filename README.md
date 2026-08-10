@@ -1,0 +1,1 @@
+# Thermoelastic-FEA-of-a-Gas-Turbine-Blade-with-an-Internal-Cooling-Hole
