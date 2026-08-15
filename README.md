@@ -48,7 +48,7 @@ Everything — the constant-strain triangle (CST) element formulation, the globa
 
 ---
 
-## 3. Modeling assumptions (explicitly stated for transparency)
+## 3. Modeling assumptions
 
 - 2D plane-stress elasticity (thin blade section approximation) — no spanwise/3D effects.
 - Steady-state thermal conduction only — no transient start-up/shutdown thermal transients.
@@ -56,9 +56,8 @@ Everything — the constant-strain triangle (CST) element formulation, the globa
 - Linear elastic material — no plasticity, creep, or high-temperature material softening.
 - No radiation or oxidation modeled at the hot-gas boundary.
 - No centrifugal (rotational) body-force loading — thermal loading only.
-- The blade root is modeled as an idealized fully-clamped boundary. This is a standard simplification, but it introduces a **local geometric stress singularity** at the root corner (a mathematical artifact of fixing a straight edge against a free edge) — this is called out explicitly in the results/limitations section below, since it directly affects how the local (as opposed to global) results should be interpreted.
+- The blade root is modeled as an idealized fully-clamped boundary. This is a standard simplification, but it introduces a **local geometric stress singularity** at the root corner (a mathematical artifact of fixing a straight edge against a free edge).
 
-These are stated up front deliberately — every FEA model is an approximation of reality, and being explicit about what's simplified (rather than presenting results as if they capture every physical effect) is itself part of doing the analysis correctly.
 
 ---
 
@@ -72,7 +71,7 @@ These are stated up front deliberately — every FEA model is an approximation o
 
 ---
 
-## 5. Verification (closed-form checks — run automatically before the main study)
+## 5. Verification 
 
 Two independent analytical checks validate the thermoelastic element formulation itself, using a simple 2-element unit-square patch with a uniform 100 K temperature rise:
 
